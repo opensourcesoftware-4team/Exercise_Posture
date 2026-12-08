@@ -37,9 +37,31 @@
 
 ![메인 화면](docs/images/main-screen.png)
 
+### AI 실시간 자세 분석 (연습하기)
+
+카메라 옆에 서면 먼저 몸 길이를 재고, 그 몸에 맞춘 정답 마네킹을 띄워 함께 앉고 일어서며 자세를 맞춥니다.
+
+| ① 몸 길이 재기 | ② 정답 마네킹을 따라 앉기 | ③ 가장 낮은 자세 비교 |
+| :---: | :---: | :---: |
+| ![몸 길이를 재는 화면](docs/images/tracker-measure.webp) | ![정답 마네킹을 따라 앉는 화면](docs/images/tracker-practice-down.webp) | ![가장 낮은 자세에서 마네킹과 비교하는 화면](docs/images/tracker-practice-bottom.webp) |
+
+### 운동 기록 대시보드
+
+종목·기간별 수행량과 정확도 추이, 자주 틀린 자세를 보여 주고, 가장 많이 틀린 자세에서 교정 가이드로 바로 이동합니다.
+
+![운동 기록 대시보드](docs/images/dashboard-screen.png)
+
+### 운동 가이드
+
+내 기록에서 가장 많이 나온 자세 오류부터 원인·교정 방법과 오류 횟수에 맞춘 교정 루틴을 보여 줍니다.
+
+![운동 가이드](docs/images/guide-screen.png)
+
 ### 운동 공유 커뮤니티
 
 ![운동 공유 커뮤니티](docs/images/community-screen.png)
+
+> 대시보드·운동 가이드 화면은 샘플 기록(`data/sample-records.json`)을 넣고 찍었습니다. 운동 가이드의 유튜브 영상은 캡처에서 빠져 있으며, 실제 화면에서는 오류 카드마다 영상이 함께 나옵니다.
 
 ## 🧩 주요 기능
 
